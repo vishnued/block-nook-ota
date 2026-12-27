@@ -7,6 +7,13 @@
       "url": "https://vishnued.github.io/block-nook-ota/ota/beach_v1.zip",
       "sha256": "67450e067225df2b59ff18f868e78ac1c2867215dfc055bd2fd30ca5f78b9ebb",
       "sizeBytes": 178464
+    },
+    "sushi": {
+      "version": 1,
+      "minAppVersion": "1.0.1",
+      "url": "https://vishnued.github.io/block-nook-ota/ota/sushi_v1.zip",
+      "sha256": "193ba886f7b2b69a5dce510cd97ecf2716d96123baa4cf7b0b4160bb2571c124",
+      "sizeBytes": 704696
     }
   }
 }
