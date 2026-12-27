@@ -1,4 +1,12 @@
 {
   "schemaVersion": 1,
-  "themes": {}
+  "themes": {
+    "beach": {
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "url": "https://vishnued.github.io/block-nook-ota/ota/beach_v1.zip",
+      "sha256": "67450e067225df2b59ff18f868e78ac1c2867215dfc055bd2fd30ca5f78b9ebb",
+      "sizeBytes": 178464
+    }
+  }
 }
