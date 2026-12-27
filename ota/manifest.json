@@ -14,6 +14,13 @@
       "url": "https://vishnued.github.io/block-nook-ota/ota/sushi_v1.zip",
       "sha256": "193ba886f7b2b69a5dce510cd97ecf2716d96123baa4cf7b0b4160bb2571c124",
       "sizeBytes": 704696
+    },
+    "garden": {
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "url": "https://vishnued.github.io/block-nook-ota/ota/garden_v1.zip",
+      "sha256": "a817a5da6c09392caeb9e9738a4d53ece591502363438e960b78194eaaf84b93",
+      "sizeBytes": 423117
     }
   }
 }
