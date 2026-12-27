@@ -9,11 +9,11 @@
       "sizeBytes": 178464
     },
     "sushi": {
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.1",
-      "url": "https://vishnued.github.io/block-nook-ota/ota/sushi_v1.zip",
-      "sha256": "193ba886f7b2b69a5dce510cd97ecf2716d96123baa4cf7b0b4160bb2571c124",
-      "sizeBytes": 704696
+      "url": "https://vishnued.github.io/block-nook-ota/ota/sushi_v2.zip",
+      "sha256": "b991d31ce22623b90fcdfa49f81793e6f5a05cf67f4c732d96ab82b3fbb180e9",
+      "sizeBytes": 704727
     },
     "garden": {
       "version": 1,
